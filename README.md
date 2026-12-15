@@ -24,10 +24,12 @@ All required Python libraries are listed in `requirements.txt` and can be instal
 
 `python -m pip install -r requirements.txt`
 
+
 ### Project Structure
 
 The repository is organised as follows:
 
+```text
 snake-trait-analysis/
 ├── README.md
 ├── requirements.txt
@@ -37,6 +39,7 @@ snake-trait-analysis/
 │   └── ReptTraits dataset v1-2.xlsx
 └── figures/
     └── (generated analysis figures)
+```
 
 
 ### Instructions
